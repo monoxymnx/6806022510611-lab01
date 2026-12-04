@@ -70,7 +70,7 @@ npm run dev
 git status
 git diff
 git add .
-git commit -m "feat: เพิ่มชื่อผู้พัฒนาในหน้าแรก"
+git commit -m "style: แก้สีหัวข้อ"
 git push
 ```
 
